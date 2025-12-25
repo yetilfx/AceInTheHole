@@ -1,0 +1,36 @@
+# Ace in the Hole Configuration Template
+# Copy this file to config.toml and customize as needed
+
+[api]
+host = "https://clob.polymarket.com"
+chain_id = 137
+request_timeout = 30
+max_retries = 3
+retry_delay = 1.0
+
+[proxy]
+enabled = false
+host = ""
+port = 8080
+username = ""
+password = ""
+
+[interface]
+enable_streamlit = true
+streamlit_port = 8501
+enable_cli = true
+
+[logging]
+level = "INFO"
+file = "logs/aceinthehole.log"
+format = "{time:YYYY-MM-DD HH:mm:ss} | {level} | {name}:{function}:{line} | {message}"
+
+[rate_limiting]
+requests_per_second = 10
+burst_size = 20
+
+[data_refresh]
+account_interval = 30  # seconds
+orders_interval = 15   # seconds
+positions_interval = 30  # seconds
+market_data_interval = 60  # seconds
